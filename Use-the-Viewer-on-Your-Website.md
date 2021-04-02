@@ -1,6 +1,6 @@
 It is possible to self-host the viewer by following the steps below:
-1. Download the [latest release](https://github.com/kovacsv/Online3DViewer/releases).
-2. Include three.js and o3dv.js files.
+1. Download the zip file for the [latest release](https://github.com/kovacsv/Online3DViewer/releases) (o3dv_&lt;version&gt;.zip).
+2. Include three.js and o3dv.js files from the zip file.
 ```html
 <script type="text/javascript" src="three.min-<version>.js"></script>
 <script type="text/javascript" src="o3dv.min-<version>.js"></script>
@@ -23,3 +23,32 @@ It is possible to self-host the viewer by following the steps below:
 You can specify model parameters:
 - **model:** Relative path to model files separated with commas.
 - **camera:** Camera parameters (eye, center, up) separated with commas.
+
+Full code (replace version in file names based on the zip file):
+```html
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta http-equiv="content-type" content="text/html;charset=utf-8">
+    <meta name="viewport" content="width=device-width, user-scalable=no">
+
+    <title>Online 3D Viewer</title>
+
+    <script type="text/javascript" src="three.min-<version>.js"></script>
+    <script type="text/javascript" src="o3dv.min-<version>.js"></script>
+    <script type='text/javascript'>
+        OV.Init3DViewerElements ();
+    </script>
+</head>
+
+<body>
+    <div class="online_3d_viewer"
+        width="800" height="600"
+        model="testfiles/obj/hundred_cubes.obj,testfiles/obj/hundred_cubes.mtl"
+        camera="3,1,2,0,0,0,0,0,1">
+    </div>
+</body>
+
+</html>
+```
