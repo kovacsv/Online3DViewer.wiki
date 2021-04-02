@@ -20,10 +20,6 @@ It is possible to self-host the viewer by following the steps below:
 </div>
 ```
 
-You can specify model parameters:
-- **model:** Relative path to model files separated with commas.
-- **camera:** Camera parameters (eye, center, up) separated with commas.
-
 Full code (replace version in file names based on the zip file):
 ```html
 <!DOCTYPE html>
@@ -52,3 +48,7 @@ Full code (replace version in file names based on the zip file):
 
 </html>
 ```
+
+You can specify model parameters:
+- **model:** Relative path to model files separated with commas.
+- **camera:** Camera parameters (eye, center, up) separated with commas.
