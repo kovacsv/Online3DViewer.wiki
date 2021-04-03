@@ -1,3 +1,12 @@
+## Source Structure
+
+The source contains the following folders:
+* **libs**: External libraries used by the solution. [jQuery](https://github.com/jquery/jquery) is needed only by the website, [three.js](https://github.com/mrdoob/three.js) is needed for the engine as well.
+* **source**: Source code of the engine. It doesn't contain any website specific codes.
+* **test**: Automatic tests for the engine itself.
+* **tools**: Several tools for building the library.
+* **website**: Source code of the website.
+
 ## Online 3D Viewer Website
 
 The website is the full source code for the web solution. It uses the engine under the hood.
