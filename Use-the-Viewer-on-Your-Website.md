@@ -40,7 +40,7 @@ Full code (replace version in file names based on the zip file):
 
 <body>
     <div class="online_3d_viewer"
-        width="800" height="600"
+        style="width: 800px; height: 600px;"
         model="testfiles/obj/hundred_cubes.obj,testfiles/obj/hundred_cubes.mtl"
         camera="3,1,2,0,0,0,0,0,1">
     </div>
