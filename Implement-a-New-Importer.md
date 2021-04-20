@@ -7,7 +7,8 @@ This document guides you through the process of creating a new importer.
 1. Add the new importer at the end of the `importers` list in the `source/import/importer.js` file.
 
 An importer class should be inherited from the `OV.ImporterBase` class, and it should implement the following methods:
-- `ResetState`: If the importer has an internal state, it should be set back to an initial state here.
+- `ClearContent`: If the importer has an internal state, references should be cleared here.
+- `ResetContent`: If the importer has an internal state, it should be set back to an initial state here.
 - `CanImportExtension`: Returns true if the extension can be imported by this importer, false otherwise.
 - `GetKnownFileFormat`: Returns the list of file formats used by the importer.
 - `GetUpDirection`: Returns the preferred up direction for this kind of file.
