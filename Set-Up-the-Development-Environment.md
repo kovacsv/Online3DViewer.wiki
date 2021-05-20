@@ -1,5 +1,5 @@
 Here are the steps to set up the development environment:
-- Always commit changes to the `dev` branch.
+- Always use the `dev` branch for development.
 - Run `npm install` from the root directory of your repository.
 - Important files:
   - `tools/config.json`: It lists all the required files for build.
