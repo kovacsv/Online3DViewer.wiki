@@ -15,8 +15,7 @@ It is possible to self-host the viewer by following the steps below:
 ```html
 <div class="online_3d_viewer"
     style="width: 800px; height: 600px;"
-    model="models/my_model.3ds,models/my_texture.png"
-    camera="-1.5,-3.0,2.0,0,0,0,0,0,1">
+    model="models/my_model.3ds,models/my_texture.png">
 </div>
 ```
 
