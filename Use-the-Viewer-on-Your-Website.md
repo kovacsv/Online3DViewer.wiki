@@ -42,7 +42,9 @@ Full code (replace version in file names based on the zip file):
     <div class="online_3d_viewer"
         style="width: 800px; height: 600px;"
         model="testfiles/obj/hundred_cubes.obj,testfiles/obj/hundred_cubes.mtl"
-        camera="3,1,2,0,0,0,0,0,1">
+        camera="3,1,2,0,0,0,0,0,1"
+        color="200,0,0"
+        background="200,200,200">
     </div>
 </body>
 
@@ -52,3 +54,5 @@ Full code (replace version in file names based on the zip file):
 You can specify model parameters:
 - **model:** Relative path to model files separated with commas.
 - **camera:** Camera parameters (eye, center, up) separated with commas.
+- **color:** Default color (r, g, b) for surfaces with no material.
+- **background:** Canvas background color (r, g, b).
