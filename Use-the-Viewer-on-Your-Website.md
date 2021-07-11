@@ -42,8 +42,8 @@ Full code (replace version in file names based on the zip file):
         style="width: 800px; height: 600px;"
         model="testfiles/obj/hundred_cubes.obj,testfiles/obj/hundred_cubes.mtl"
         camera="3,1,2,0,0,0,0,0,1"
-        default_color="200,0,0"
-        background_color="200,200,200">
+        defaultcolor="200,0,0"
+        backgroundcolor="200,200,200">
     </div>
 </body>
 
@@ -53,7 +53,7 @@ Full code (replace version in file names based on the zip file):
 You can specify model parameters:
 - **model:** Relative path to model files separated with commas.
 - **camera:** Camera parameters (eye, center, up) separated with commas.
-- **default_color:** Default color (r, g, b) for surfaces with no material.
-- **background_color:** Canvas background color (r, g, b).
+- **defaultcolor:** Default color (r, g, b) for surfaces with no material.
+- **backgroundcolor:** Canvas background color (r, g, b).
 
-_Please note, that before version 0.7.16 default_color was called color, and background_color was called background._
+_Please note, that before version 0.7.16 defaultcolor was called color, and backgroundcolor was called background._
