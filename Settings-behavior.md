@@ -1,6 +1,6 @@
 _This is a draft plan!_
 
-|                     | Background Color | Default Color |
+|                     | Background color | Default color |
 |---------------------|------------------|---------------|
 |Remembered in session|✔                 |✔             |
 |Stored in cookie     |✔                 |✔             |
