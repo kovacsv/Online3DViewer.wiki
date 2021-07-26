@@ -61,7 +61,7 @@ You can specify model parameters:
 
 ## Customization
 
-The initialization has an optional callback which returns you all the underlying canvas elements and viewers. With this callback you can customize the behavior after the viewers are loaded.
+The initializer function has an optional callback which returns you all the underlying canvas elements and viewers. With this callback you can customize the behavior after the viewers are loaded.
 
 ```js
 OV.Init3DViewerElements (function (viewers) {
