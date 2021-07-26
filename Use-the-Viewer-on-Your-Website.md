@@ -1,3 +1,5 @@
+## Default Behavior
+
 It is possible to self-host the viewer by following the steps below:
 1. Download the zip file for the [latest release](https://github.com/kovacsv/Online3DViewer/releases) (o3dv_&lt;version&gt;.zip).
 2. Include three.js and o3dv.js files from the zip file.
@@ -56,3 +58,14 @@ You can specify model parameters:
 - **defaultcolor:** Default color (r, g, b) for surfaces with no material. _(Before version 0.7.16 it was called color.)_
 - **backgroundcolor:** Canvas background color (r, g, b). _(Before version 0.7.16 it was called background.)_
 - **environmentmap:** Comma separated list of six images forming a texture box. _(From version 0.7.17.)_
+
+## Customization
+
+The initialization has an optional callback which returns you all the underlying canvas elements and viewers. With this callback you can customize the behavior after the viewers are loaded.
+
+```js
+OV.Init3DViewerElements (function (viewers) {
+    let firstViewer = viewers[0].viewer;
+    firstViewer.SetBackgroundColor (new OV.Color (34, 34, 34));
+});
+```
