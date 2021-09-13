@@ -2,7 +2,7 @@ Before implementing a new feature or fixing a bug, please read the following gui
 
 ## Basic Guidelines
 
-Pull requests should target the `dev` branch. Please create a separate pull request for every feature or bug fix.
+Before you start, learn how to [[Set Up the Development Environment]]. Pull requests should target the `dev` branch. Please create a separate pull request for every feature or bug fix.
 
 ## Bug Fixing Guidelines
 
