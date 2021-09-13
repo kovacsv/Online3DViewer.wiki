@@ -23,5 +23,6 @@ The engine is a library that allows you to visualize models easily on your own w
 
 These documents help you start with the developer environment.
 - [[Set Up the Development Environment]]
+- [[Contribution Guidelines]]
 - [[Implement a New Importer]]
 - [[Implement a New Exporter]]
