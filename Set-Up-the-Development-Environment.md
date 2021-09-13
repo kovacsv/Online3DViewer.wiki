@@ -8,3 +8,4 @@ Here are the steps to set up the development environment:
   - `npm run test`: Runs all of the tests.
   - `npm run update`: Updates all of the file includes based on the config file.
   - `npm run build`: Builds the releasable version of the website.
+  - `npm run svg`: Generates the icon font from the svg icons.
