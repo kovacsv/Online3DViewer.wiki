@@ -18,3 +18,4 @@ There are several aspects that should be taken into consideration when implement
 - Does it need to be configurable?
   - Where should we store the configuration (cookie, url parameter, something else)?
   - Where should be the configuration UI (modal dialog, settings panel, something else)?
+- How to test the new feature?
