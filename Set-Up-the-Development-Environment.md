@@ -16,4 +16,4 @@ Run `npm start`, and then open `http://localhost:8080/website` in your browser.
 
 ## File handling
 
-The file `tools/config.json` lists all the files needed. If you create a new file add it to this list, and then run `npm run update`.
+The file `tools/config.json` lists all the files needed. If you create a new file add it to this list, and then run `npm run update` to update the included file list in every html file.
