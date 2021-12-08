@@ -58,7 +58,7 @@ You can specify model parameters:
 - **camera:** Camera parameters (eye, center, up) separated with commas.
 - **defaultcolor:** Default color (r, g, b) for surfaces with no material. _(Before version 0.7.16 it was called color.)_
 - **backgroundcolor:** Canvas background color (r, g, b). _(Before version 0.7.16 it was called background.)_
-- **edgesettings:** Edge display settings ('on'/'off', r, g, b, threshold angle). _(Only from version 0.8.2.)_
+- **edgesettings:** Edge display settings ('on'/'off', r, g, b, threshold angle). _(From version 0.8.2.)_
 - **environmentmap:** Comma separated list of six images forming a texture box. _(From version 0.7.17.)_
 
 ## Customization
