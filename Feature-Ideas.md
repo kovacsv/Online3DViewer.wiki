@@ -1,5 +1,8 @@
 - Measure tool
 - GRID display
+- Base plane display
 - Shadow display
 - Rendering (ray trace or path trace)
 - Animations
+- Navigation improvements
+- Navigation cube
