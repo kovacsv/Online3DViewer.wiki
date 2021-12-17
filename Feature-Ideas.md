@@ -1,8 +1,13 @@
 - Measure tool
 - GRID display
 - Base plane display
-- Shadow display
+- Environment map selector
 - Rendering (ray trace or path trace)
 - Animations
 - Navigation improvements
-- Navigation cube
+  - Smart orbit center
+  - Navigation cube
+- Visualization improvements
+  - Axonometric view
+  - Shadow display
+  - Toggle material/texture
