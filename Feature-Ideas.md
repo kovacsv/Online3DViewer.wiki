@@ -11,3 +11,6 @@
   - Axonometric view
   - Shadow display
   - Toggle material/texture
+  - Transparent background color
+  - Transparent default color
+
