@@ -1,0 +1,5 @@
+- Measure tool
+- GRID display
+- Shadow display
+- Rendering (ray trace or path trace)
+- Animations
