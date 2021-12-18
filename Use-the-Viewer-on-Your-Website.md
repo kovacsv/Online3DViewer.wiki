@@ -1,6 +1,6 @@
 ## Default Behavior
 
-It is possible to self-host the viewer by following the steps below:
+It is possible to self-host the viewer engine by following the steps below:
 1. Download the zip file for the [latest release](https://github.com/kovacsv/Online3DViewer/releases) (o3dv_&lt;version&gt;.zip).
 2. Include three.js and o3dv.js files from the zip file.
 ```html
