@@ -1,3 +1,5 @@
+It's possible to embed the Online 3D Viewer Engine in your website to show a 3D model visualization.
+
 ## Default Behavior
 
 It is possible to self-host the viewer engine by following the steps below:
