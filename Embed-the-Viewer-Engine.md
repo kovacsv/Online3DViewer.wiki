@@ -71,13 +71,51 @@ You can specify model parameters:
 - **edgesettings:** Edge display settings ('on'/'off', r, g, b, threshold angle). _(From version 0.8.2.)_
 - **environmentmap:** Comma separated list of six images forming a texture box. _(From version 0.7.17.)_
 
-## Customization
+## Embed with Code
 
-The `Init3DViewerElements` function has an optional callback which returns you all the underlying canvas elements and viewers. With this callback you can customize the behavior after the viewers are loaded.
+_This is available from version 0.8.3_ only.
 
+1. Download the zip file for the [latest release](https://github.com/kovacsv/Online3DViewer/releases) (o3dv_&lt;version&gt;.zip).
+2. Include three.js and o3dv.js files from the zip file on your site.
+```html
+<script type="text/javascript" src="three.min.js"></script>
+<script type="text/javascript" src="o3dv.min.js"></script>
+```
+
+Now you can create an `OV.EmbeddedViewer` instance anywhere it's needed. For example:
 ```js
-OV.Init3DViewerElements (function (viewers) {
-    let firstViewer = viewers[0].viewer;
-    firstViewer.SetBackgroundColor (new OV.Color (34, 34, 34));
+window.addEventListener ('load', () => {
+    // get the parent element of the viewer
+    let parentDiv = document.getElementById ('viewer');
+
+    // initialize the viewer with the parent element and some parameters
+    let viewer = new OV.EmbeddedViewer (parentDiv, {
+        camera : new OV.Camera (
+            new OV.Coord3D (-1.5, -3.0, 2.0),
+            new OV.Coord3D (0.0, 0.0, 0.0),
+            new OV.Coord3D (0.0, 0.0, 1.0)
+        ),
+        backgroundColor : new OV.Color (255, 255, 255),
+        defaultColor : new OV.Color (200, 200, 200),
+        edgeSettings : {
+            showEdges : false,
+            edgeColor : new OV.Color (0, 0, 0),
+            edgeThreshold : 1
+        },
+        environmentMap : [
+            '../website/assets/envmaps/grayclouds/posx.jpg',
+            '../website/assets/envmaps/grayclouds/negx.jpg',
+            '../website/assets/envmaps/grayclouds/posy.jpg',
+            '../website/assets/envmaps/grayclouds/negy.jpg',
+            '../website/assets/envmaps/grayclouds/posz.jpg',
+            '../website/assets/envmaps/grayclouds/negz.jpg'
+        ]
+    });
+
+    // load a model providing model urls
+    viewer.LoadModelFromUrls ([
+        '../../test/testfiles/obj/hundred_cubes.obj',
+        '../../test/testfiles/obj/hundred_cubes.mtl'
+    ]);
 });
 ```
