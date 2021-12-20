@@ -8,7 +8,7 @@ There are two ways to embed the engine:
 - Use the provided helper functions, and define everything as attributes of the parent element. This is the easiest way to embed the engine.
 - Do the initialization by code. This needs some scripting, but you will have more freedom.
 
-## Embed with helper functions
+## Embed with helper function
 
 1. Download the zip file for the [latest release](https://github.com/kovacsv/Online3DViewer/releases) (o3dv_&lt;version&gt;.zip).
 2. Include three.js and o3dv.js files from the zip file on your site.
@@ -71,7 +71,7 @@ You can specify model parameters:
 - **edgesettings:** Edge display settings ('on'/'off', r, g, b, threshold angle). _(From version 0.8.2.)_
 - **environmentmap:** Comma separated list of six images forming a texture box. _(From version 0.7.17.)_
 
-## Embed with Code
+## Embed with coding
 
 _This is available from version 0.8.3 only._
 
