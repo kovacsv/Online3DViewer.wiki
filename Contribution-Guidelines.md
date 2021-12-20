@@ -13,7 +13,7 @@ It's recommended to create an issue before fixing a bug, so it can be discussed 
 It's recommended to create an issue before implementing a new feature. It's always better to discuss the solution before you start to implement it.
 
 There are several aspects that should be taken into consideration when implementing something new:
-- How will the new feature fit in the existing user interface, and user experience?
+- How will the new feature fit in the existing user interface and user experience?
 - Will it work with any kind of model (regardless of color, size, etc.)?
 - Does it need to be configurable?
   - Where should we store the configuration (cookie, url parameter, something else)?
