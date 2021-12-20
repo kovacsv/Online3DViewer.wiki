@@ -1,21 +1,29 @@
-It's possible to embed the Online 3D Viewer Engine in your website to show a 3D model visualization.
+It's possible to embed the Online 3D Viewer Engine in your website to visualize 3D models.
 
-## Default Behavior
+## Basics
 
-It is possible to self-host the viewer engine by following the steps below:
+The embedding code needs a parent element (preferably a div). The viewer canvas will be automatically resized to the size of the parent element. On window resize the size will be automatically adjusted, but if you resize the parent element manually, you have to call te resize function of the viewer.
+
+There are two ways to embed the engine:
+- Use the provided helper functions, and define everything as attributes of the parent element. This is the easiest way to embed the engine.
+- Do the initialization by code. This needs some scripting, but you will have more freedom.
+
+## Embed with helper functions
+
 1. Download the zip file for the [latest release](https://github.com/kovacsv/Online3DViewer/releases) (o3dv_&lt;version&gt;.zip).
-2. Include three.js and o3dv.js files from the zip file.
+2. Include three.js and o3dv.js files from the zip file on your site.
 ```html
-<script type="text/javascript" src="three.min-<version>.js"></script>
-<script type="text/javascript" src="o3dv.min-<version>.js"></script>
+<script type="text/javascript" src="three.min.js"></script>
+<script type="text/javascript" src="o3dv.min.js"></script>
 ```
-3. Initialize the viewer in the head of your document.
+3. Call the initialization code anywhere on the site.
 ```html
 <script type='text/javascript'>
     OV.Init3DViewerElements ();
 </script>
 ```
-4. Place div elements with model references anywhere in your page.
+
+And that's it. If you create elements with the class name `online_3d_viewer`, the models will be automatically loaded. For example:
 ```html
 <div class="online_3d_viewer"
     style="width: 800px; height: 600px;"
@@ -23,7 +31,7 @@ It is possible to self-host the viewer engine by following the steps below:
 </div>
 ```
 
-Full code (replace version in file names based on the zip file):
+Full code:
 ```html
 <!DOCTYPE html>
 <html>
@@ -34,8 +42,8 @@ Full code (replace version in file names based on the zip file):
 
     <title>Online 3D Viewer</title>
 
-    <script type="text/javascript" src="three.min-<version>.js"></script>
-    <script type="text/javascript" src="o3dv.min-<version>.js"></script>
+    <script type="text/javascript" src="three.min.js"></script>
+    <script type="text/javascript" src="o3dv.min.js"></script>
     <script type='text/javascript'>
         OV.Init3DViewerElements ();
     </script>
