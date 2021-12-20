@@ -83,6 +83,7 @@ _This is available from version 0.8.3_ only.
 ```
 
 Now you can create an `OV.EmbeddedViewer` instance anywhere it's needed. For example:
+
 ```js
 window.addEventListener ('load', () => {
     // get the parent element of the viewer
