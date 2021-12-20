@@ -73,7 +73,7 @@ You can specify model parameters:
 
 ## Embed with Code
 
-_This is available from version 0.8.3_ only.
+_This is available from version 0.8.3 only._
 
 1. Download the zip file for the [latest release](https://github.com/kovacsv/Online3DViewer/releases) (o3dv_&lt;version&gt;.zip).
 2. Include three.js and o3dv.js files from the zip file on your site.
@@ -120,3 +120,8 @@ window.addEventListener ('load', () => {
     ]);
 });
 ```
+
+After the initailization you can access the `OV.Viewer` instance by calling the `GetViewer` function of the `OV.EmbeddedViewer` instance. With the viewer instance you can access all the functionalities of the viewer.
+
+Since currently no detailed documentation is available, you may check the code of the `OV.Viewer` class for the available functions:
+https://github.com/kovacsv/Online3DViewer/blob/master/source/viewer/viewer.js
