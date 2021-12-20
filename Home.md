@@ -17,7 +17,7 @@ The website is the full source code for the web solution. It uses the engine und
 ## Online 3D Viewer Engine
 
 The engine is a library that allows you to visualize models easily on your own website. Here you can find some documentation about using the engine.
-- [[Embed the Viewer Engine in Your Website]]
+- [[Embed the Viewer Engine]]
 
 ## Contribution
 
