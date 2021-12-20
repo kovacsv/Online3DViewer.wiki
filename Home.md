@@ -1,13 +1,12 @@
 ## Source Structure
 
 The source contains the following folders:
-* **libs**: External libraries used by the solution:
-  * [jquery](https://github.com/jquery/jquery) for implementing website functionality.
-  * [three.js](https://github.com/mrdoob/three.js) for visualization.
-  * [rhino3dm](https://github.com/mcneel/rhino3dm) for importing Rhino files.
-* **source**: Source code of the engine. It doesn't contain any website specific codes.
+* **assets**: Various assets used in the code or in other platforms.
+* **libs**: External libraries used by the solution.
+* **sandbox**: Various examples mostly for using the engine.
+* **source**: Source code of the engine. It doesn't contain any website specific code.
 * **test**: Automatic tests for the engine itself.
-* **tools**: Several tools for building the library.
+* **tools**: Tools for building the library.
 * **website**: Source code of the website.
 
 ## Online 3D Viewer Website
