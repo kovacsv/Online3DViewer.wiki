@@ -13,4 +13,7 @@
   - Toggle material/texture
   - Transparent background color
   - Transparent default color
+- Undo/Redo
+- Multiselection
+
 
