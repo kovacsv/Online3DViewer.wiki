@@ -10,8 +10,8 @@ There are two ways to embed the engine:
 
 ## Embed with helper function
 
-1. Download the zip file for the [latest release](https://github.com/kovacsv/Online3DViewer/releases) (o3dv_&lt;version&gt;.zip).
-2. Include three.js and o3dv.js files from the zip file on your site.
+1. Download and extract the zip file for the [latest release](https://github.com/kovacsv/Online3DViewer/releases) (o3dv_&lt;version&gt;.zip).
+2. Include the `three.min.js` and the `o3dv.min.js` files on your site.
 ```html
 <script type="text/javascript" src="three.min.js"></script>
 <script type="text/javascript" src="o3dv.min.js"></script>
@@ -75,15 +75,15 @@ You can specify model parameters:
 
 _This is available from version 0.8.3 only._
 
-1. Download the zip file for the [latest release](https://github.com/kovacsv/Online3DViewer/releases) (o3dv_&lt;version&gt;.zip).
-2. Include three.js and o3dv.js files from the zip file on your site.
+1. Download and extract the zip file for the [latest release](https://github.com/kovacsv/Online3DViewer/releases) (o3dv_&lt;version&gt;.zip).
+2. Include the `three.min.js` and the `o3dv.min.js` files on your site.
 ```html
 <script type="text/javascript" src="three.min.js"></script>
 <script type="text/javascript" src="o3dv.min.js"></script>
 ```
+3. Create an `OV.EmbeddedViewer` instance anywhere it's needed. 
 
-Now you can create an `OV.EmbeddedViewer` instance anywhere it's needed. For example:
-
+Example:
 ```js
 window.addEventListener ('load', () => {
     // get the parent element of the viewer
