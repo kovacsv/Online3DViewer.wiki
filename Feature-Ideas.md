@@ -4,6 +4,9 @@
 - Environment map selector
 - Rendering (ray trace or path trace)
 - Animations
+- Geometry
+  - Point Clouds
+  - Lines
 - Navigation improvements
   - Smart orbit center
   - Navigation cube
