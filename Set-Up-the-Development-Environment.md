@@ -39,7 +39,7 @@ Several scripts are available for development.
 
 **Testing and checking:**
 
-* `npm run test`: Runs the unit tests.
+* `npm run test`: Runs all unit tests.
 * `npm run lint`: Runs eslint on the codebase.
 
 **Creating releasable package:**
