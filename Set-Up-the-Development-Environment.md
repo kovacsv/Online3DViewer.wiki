@@ -35,7 +35,7 @@ Do the following steps to set up the development environment:
 
 ## Scripts
 
-Several scripts are available during development.
+Several scripts are available for development.
 
 **Testing and checking:**
 
