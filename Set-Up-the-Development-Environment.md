@@ -1,4 +1,4 @@
-At the moment the setup differs on the master and the dev branch. Later the dev workflow will apply to all branches.
+At the moment the setup differs on the master and the dev branch.
 
 # Master Branch
 
