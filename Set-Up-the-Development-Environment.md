@@ -24,25 +24,20 @@ The file `tools/config.json` lists all the files needed. If you create a new fil
 
 # Dev Branch
 
-The code is written as javascript modules, so you need to compile it before usage.
+The code is written as javascript modules, so you need to compile it before usage. The repository is set up to use the development build everywhere, and there is a separate command to generate the production build for the engine and the website.
 
 ## Set up environment
 
-Run `npm install` from the root directory of your repository.
-
-## Build the code 
-Run `npm run build_dev` to generate the development version of the engine and the website. By default this build is used by the website, and every examples in the sandbox folder.
-
-## Try out the website
-
-Run `npm start`, and then open `http://localhost:8080/website` in your browser.
+* Run `npm install` from the root directory of your repository.
+* Run `npm run build_dev` to generate the development version of the engine and the website.
+* Run `npm start`, and then open `http://localhost:8080/website` in your browser.
 
 ## Scripts
 
 - `npm run test`: Runs the unit tests.
 - `npm run lint`: Runs eslint on the codebase.
-- `npm run create_package`: Generates the production version of the engine and the website. This is the recommended way to release your modifications.
-- `npm run create_dist`: Same as the above, but runs all of the possible checks. This should be run before every release.
+- `npm run create_package`: Generates the production version of the engine and the website.
+- `npm run create_dist`: Generates the production version of the engine and the website, and runs all the possible checks.
 - `npm run build_dev`: Builds the development version of the engine and the website.
 - `npm run build_engine_dev`: Builds the development version of the engine.
 - `npm run build_engine_prod`: Builds the production version of the engine.
