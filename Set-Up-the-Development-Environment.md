@@ -56,4 +56,5 @@ Several scripts are available during development.
 * `npm run build_website_prod`: Builds the production version of the website.
 
 **Helper scripts:**
-* ...
+* `npm run generate_icon_font`: Generates the icon font from the content of the `assets/icons` folder.
+* `npm run update_engine_exports`: Generates a file that contains all the exported symbol to build the engine.
