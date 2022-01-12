@@ -54,3 +54,6 @@ Several scripts are available during development.
 * `npm run build_engine_prod`: Builds the production version of the engine.
 * `npm run build_website_dev`: Builds the development version of the website.
 * `npm run build_website_prod`: Builds the production version of the website.
+
+**Helper scripts:**
+* ...
