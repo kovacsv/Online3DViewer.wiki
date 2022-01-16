@@ -6,8 +6,9 @@ The source contains the following folders:
 * **assets**: Various assets used in the code or in other platforms.
 * **libs**: External libraries used by the solution.
 * **sandbox**: Various examples mostly for using the engine.
-* **source/engine**: Source code of the engine. It doesn't contain any website specific code.
-* **source/website**: Source code of the website.
+* **source**: Source code of the engine and the website.
+  * **engine**: Source code of the engine. It doesn't contain any website specific code.
+  * **website**: Source code of the website.
 * **test**: Automatic tests for the engine itself.
 * **tools**: Tools for building the library.
 * **website**: Static resources for the website.
