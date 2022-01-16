@@ -1,10 +1,9 @@
 This document guides you through the process of creating a new importer.
 
 1. [[Set Up the Development Environment]]
-1. Create a new importer file in the `source/import` folder.
-1. Add the new file to the `tools/config.json` file, and run `npm run update`.
+1. Create a new importer file in the `source/engine/import` folder.
 1. Implement the importer based on one of the existing ones.
-1. Add the new importer at the end of the `importers` list in the `source/import/importer.js` file.
+1. Add the new importer at the end of the `importers` list in the `source/engine/import/importer.js` file.
 
 An importer class should be inherited from the `OV.ImporterBase` class, and it should implement the following methods:
 - `CanImportExtension`: Returns true if the extension can be imported by this importer, false otherwise.
