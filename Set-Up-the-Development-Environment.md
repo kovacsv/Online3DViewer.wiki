@@ -1,5 +1,12 @@
 The code is written as javascript modules, so you need to compile it before usage. The repository is set up to use the development build everywhere, and there is a separate command to generate the production build for the engine and the website.
 
+## Set up the environment
+
+Do the following steps to set up the development environment:
+* Run `npm install` from the root directory of your repository.
+* Run `npm run build_dev` to generate the development version of the engine and the website.
+* Run `npm start`, and then open `http://localhost:8080/website` in your browser.
+
 ## Source structure
 
 The source contains the following folders:
@@ -12,13 +19,6 @@ The source contains the following folders:
 * **test**: Automatic tests for the engine itself.
 * **tools**: Tools for building the library.
 * **website**: Static resources for the website.
-
-## Set up the environment
-
-Do the following steps to set up the development environment:
-* Run `npm install` from the root directory of your repository.
-* Run `npm run build_dev` to generate the development version of the engine and the website.
-* Run `npm start`, and then open `http://localhost:8080/website` in your browser.
 
 ## Scripts
 
