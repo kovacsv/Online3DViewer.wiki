@@ -1,6 +1,6 @@
 The code is written as javascript modules, so you need to compile it before usage. The repository is set up to use the development build everywhere, and there is a separate command to generate the production build for the engine and the website.
 
-## Source Structure
+## Source structure
 
 The source contains the following folders:
 * **assets**: Various assets used in the code or in other platforms.
