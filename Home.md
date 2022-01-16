@@ -1,4 +1,7 @@
-The Online 3D Viewer engine allows you to visualize models easily on your own website. Here you can find some documentation about using the engine.
+Online 3D Viewer builds up from two parts:
+
+* **Engine**: A library to import and export 3D model formats, and visualize them.
+* **Website**: The source code of the https://3d.viewer.net site.
 
 ## Get Started
 - [[Set Up the Development Environment]]
