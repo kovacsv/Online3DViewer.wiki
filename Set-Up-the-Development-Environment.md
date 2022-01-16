@@ -1,30 +1,16 @@
-At the moment the setup differs on the master and the dev branch.
-
-# Master Branch
-
-## Set up environment
-
-Run `npm install` from the root directory of your repository.
-
-## Try out the code
-
-Run `npm start`, and then open `http://localhost:8080/website` in your browser.
-
-## Scripts
-
-- `npm start`: Starts a local webserver for development.
-- `npm run test`: Runs all of the tests.
-- `npm run update`: Updates all of the file includes based on the config file.
-- `npm run build`: Builds the releasable version of the website.
-- `npm run svg`: Generates the icon font from the svg icons.
-
-## File handling
-
-The file `tools/config.json` lists all the files needed. If you create a new file add it to this list, and then run `npm run update` to update the included file list in every html file.
-
-# Dev Branch
-
 The code is written as javascript modules, so you need to compile it before usage. The repository is set up to use the development build everywhere, and there is a separate command to generate the production build for the engine and the website.
+
+## Source Structure
+
+The source contains the following folders:
+* **assets**: Various assets used in the code or in other platforms.
+* **libs**: External libraries used by the solution.
+* **sandbox**: Various examples mostly for using the engine.
+* **source/engine**: Source code of the engine. It doesn't contain any website specific code.
+* **source/website**: Source code of the website.
+* **test**: Automatic tests for the engine itself.
+* **tools**: Tools for building the library.
+* **website**: Static resources for the website.
 
 ## Set up the environment
 
