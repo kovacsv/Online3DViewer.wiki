@@ -125,3 +125,11 @@ After the initailization you can access the `OV.Viewer` instance by calling the 
 
 Since currently no detailed documentation is available, you may check the code of the `OV.Viewer` class for the available functions:
 https://github.com/kovacsv/Online3DViewer/blob/master/source/viewer/viewer.js
+
+## External library usage
+
+Some of the importers are implemented using external libraries. These are found in the `libs` folder of the package. To make these libraries available, you have to tell the engine where to find them. The location of the external libraries can be set with the `OV.SetExternalLibLocation` call. For example:
+
+```js
+OV.SetExternalLibLocation ('libs');
+```
