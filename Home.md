@@ -3,7 +3,7 @@
 Online 3D Viewer builds up from two parts:
 
 * **Engine**: A library to import and export 3D model formats, and visualize them.
-* **Website**: The source code of the https://3d.viewer.net site.
+* **Website**: The source code of the https://3dviewer.net site.
 
 ## Get Started
 - [[Set Up the Development Environment]]
