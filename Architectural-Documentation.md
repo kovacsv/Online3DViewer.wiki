@@ -4,11 +4,17 @@ The code is separated into two logical parts: the engine and the website.
 
 ### Engine
 
+Source: `source/engine`.
+
 The main goal of the engine to provide a reusable 3D model viewer functionality. The engine contains all the import, export, and visualization logic, and it is designed to be embedded in any website. The engine depends on some third-party libraries, the most important one is [three.js](https://github.com/mrdoob/three.js/).
 
 ### Website
 
+Source: `source/website` for javascript, `website` for html and css.
+
 The website contains all the code for the web application that you see at [3dviewer.net](https://3dviewer.net). The website uses the engine under the hood, this module contains only the codes that needed for the web application to work.
+
+Actually, there are two sites. One that you see when you visit the page (`index.html`), and one that you see when you embed the page (`embed.html`). The embedded page is a simplified version of the website without any controls, but you can modify almost every settings of the website using url parameters.
 
 ## Model Types
 
