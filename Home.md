@@ -6,6 +6,7 @@ Online 3D Viewer builds up from two parts:
 * **Website**: The source code of the https://3dviewer.net site.
 
 ## Get Started
+- [[Architectural Documentation]]
 - [[Set Up the Development Environment]]
 - [[Embed the Viewer Engine]]
 
