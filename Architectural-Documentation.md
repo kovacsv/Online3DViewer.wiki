@@ -22,3 +22,5 @@ The most important architectural choice is the presence of the internal model fo
 
 The figure below shows the conversion flow between the model formats, and explains which model is used for what.
 ![model_types](https://user-images.githubusercontent.com/2034315/164751527-96c45d8e-4a55-47f6-8264-93f0e6af3c0a.png)
+
+The whole conversion process is grouped together in the `ThreeModelLoader` class. It gets a list of files, and the returns both the internal and the three.js models. It can work on both file urls and file binary objects.
