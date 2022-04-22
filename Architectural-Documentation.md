@@ -19,4 +19,6 @@ Actually, there are two sites. One that you see when you visit the page (`index.
 ## Model Types
 
 The most important architectural choice is the presence of the internal model format. Every 3D model is converted to the internal format, and it's converted to the three.js model format. This makes available for all the functionality to be independent of the format of the input model.
+
+The figure below show the conversion flow between the model formats, and explain which model is used for what.
 ![model_types](https://user-images.githubusercontent.com/2034315/164751527-96c45d8e-4a55-47f6-8264-93f0e6af3c0a.png)
