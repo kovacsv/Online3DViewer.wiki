@@ -40,3 +40,8 @@ Parts of the website:
 
 ![website_structure](https://user-images.githubusercontent.com/2034315/164782095-50964fae-eefe-4ee2-a71b-429f50bcff61.png)
 
+## External Libraries
+
+The code of the website is not packed into one file, because with all the dependecies it would end up in a really large file, and most of the users don't need all of the dependencies. So external libraries are delay loaded (with the exception of three.js itself, because it needs to be loaded before the engine or website code).
+
+The `LoadExternalLibrary` function loads the file at the given path. The path should be relative to the path set by the `SetExternalLibLocation` function. All external libraries can be found in the `libs` folder. 
