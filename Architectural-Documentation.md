@@ -12,7 +12,7 @@ The main goal of the engine to provide a reusable 3D model viewer functionality.
 
 Source: `source/website` for javascript, `website` for html and css.
 
-The website contains all the code for the web application that you see at [3dviewer.net](https://3dviewer.net). The website uses the engine under the hood, this module contains only the codes that needed for the web application to work.
+The website contains all the code for the web application that you see at [3dviewer.net](https://3dviewer.net). The website uses the engine under the hood, and contains only the codes that needed for the web application to work.
 
 Actually, there are two sites. One that you see when you visit the page (`index.html`), and one that you see when you embed the page (`embed.html`). The embedded page is a simplified version of the website without any controls, but you can modify almost every settings of the website using url parameters.
 
