@@ -24,3 +24,19 @@ The figure below shows the conversion flow between the model formats, and explai
 ![model_types](https://user-images.githubusercontent.com/2034315/164751527-96c45d8e-4a55-47f6-8264-93f0e6af3c0a.png)
 
 The whole conversion process is grouped together in the `ThreeModelLoader` class. It gets a list of files, and the returns both the internal and the three.js models. It can work on both file urls and file binary objects.
+
+## Website
+
+The website is a single-page application. The functionality is separated into several classes, and the `Website` class gathers all together.
+
+Parts of the website:
+- **Header:** Place of the logo and some icon buttons.
+- **Toolbar:** Set of actions that are operating on the whole model.
+- **Navigator:** Interface for navigating in the model from several aspects.
+- **Sidebar:**
+  - Interface for showing information about the whole model or the selection.
+  - Interface for modifying the settings of the application.
+- **Viewer:** The canvas to display the model.
+
+![website_structure](https://user-images.githubusercontent.com/2034315/164782095-50964fae-eefe-4ee2-a71b-429f50bcff61.png)
+
