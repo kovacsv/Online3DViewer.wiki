@@ -6,7 +6,7 @@ The code is separated into two logical parts: the engine and the website.
 
 Source: `source/engine`.
 
-The main goal of the engine to provide a reusable 3D model viewer functionality. The engine contains all the import, export, and visualization logic, and it is designed to be embedded in any website. The engine depends on some third-party libraries, the most important one is [three.js](https://github.com/mrdoob/three.js/).
+The main goal of the engine to provide a reusable 3D model viewer functionality. The engine contains all the import, export, and visualization logics, and it is designed to be embedded in any website. The engine depends on some third-party libraries, the most important one is [three.js](https://github.com/mrdoob/three.js/).
 
 ### Website
 
