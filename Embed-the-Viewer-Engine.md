@@ -132,7 +132,7 @@ https://github.com/kovacsv/Online3DViewer/blob/master/source/viewer/viewer.js
 
 ## Using the provided external libraries
 
-Some of the importers are implemented using external libraries. These are found in the `libs` folder of the package. To make these libraries available, you have to tell the engine where to find them. The location of the external libraries can be set with the `OV.SetExternalLibLocation` call. For example:
+Some of the importers are implemented using external libraries. These are found in the `libs` folder of the package. To make these libraries available, you have to tell the engine where to find them. The location of the external libraries can be set with the `OV.SetExternalLibLocation` call. Make sure to call it before any other engine calls. For example:
 
 ```js
 OV.SetExternalLibLocation ('libs');
