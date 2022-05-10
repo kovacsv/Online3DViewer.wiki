@@ -19,7 +19,8 @@ There are two ways to embed the engine:
 3. Call the initialization code anywhere on the site.
 ```html
 <script type='text/javascript'>
-    OV.Init3DViewerElements ();
+    OV.SetExternalLibLocation ('libs'); // tell the engine where to find the libs folder
+    OV.Init3DViewerElements (); // init all viewers on the page
 </script>
 ```
 
@@ -45,6 +46,7 @@ Full code:
     <script type="text/javascript" src="three.min.js"></script>
     <script type="text/javascript" src="o3dv.min.js"></script>
     <script type='text/javascript'>
+        OV.SetExternalLibLocation ('libs');
         OV.Init3DViewerElements ();
     </script>
 </head>
@@ -85,6 +87,9 @@ _This is available from version 0.8.3 only._
 
 Example:
 ```js
+// tell the engine where to find the libs folder
+OV.SetExternalLibLocation ('libs');
+
 window.addEventListener ('load', () => {
     // get the parent element of the viewer
     let parentDiv = document.getElementById ('viewer');
