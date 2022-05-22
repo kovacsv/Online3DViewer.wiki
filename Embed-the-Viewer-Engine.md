@@ -13,7 +13,6 @@ There are two ways to embed the engine:
 1. Download and extract the zip file for the [latest release](https://github.com/kovacsv/Online3DViewer/releases) (o3dv_&lt;version&gt;.zip).
 2. Include the `o3dv.min.js` file on your site.
 ```html
-<script type="text/javascript" src="three.min.js"></script>
 <script type="text/javascript" src="o3dv.min.js"></script>
 ```
 3. Call the initialization code anywhere on the site.
@@ -43,7 +42,6 @@ Full code:
 
     <title>Online 3D Viewer</title>
 
-    <script type="text/javascript" src="three.min.js"></script>
     <script type="text/javascript" src="o3dv.min.js"></script>
     <script type='text/javascript'>
         OV.SetExternalLibLocation ('libs');
@@ -78,9 +76,8 @@ You can specify model parameters:
 _This is available from version 0.8.3 only._
 
 1. Download and extract the zip file for the [latest release](https://github.com/kovacsv/Online3DViewer/releases) (o3dv_&lt;version&gt;.zip).
-2. Include the `three.min.js` and the `o3dv.min.js` files on your site.
+2. Include the `o3dv.min.js` file on your site.
 ```html
-<script type="text/javascript" src="three.min.js"></script>
 <script type="text/javascript" src="o3dv.min.js"></script>
 ```
 3. Create an `OV.EmbeddedViewer` instance anywhere it's needed. 
