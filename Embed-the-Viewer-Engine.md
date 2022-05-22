@@ -11,7 +11,7 @@ There are two ways to embed the engine:
 ## Embed with helper function
 
 1. Download and extract the zip file for the [latest release](https://github.com/kovacsv/Online3DViewer/releases) (o3dv_&lt;version&gt;.zip).
-2. Include the `three.min.js` and the `o3dv.min.js` files on your site.
+2. Include the `o3dv.min.js` file on your site.
 ```html
 <script type="text/javascript" src="three.min.js"></script>
 <script type="text/javascript" src="o3dv.min.js"></script>
