@@ -1,26 +1,36 @@
 It's possible to embed the Online 3D Viewer Engine in your website to visualize 3D models.
 
-## Basics
+## How to get the engine?
 
-The embedding code needs a parent element (preferably a div). The viewer canvas will be automatically resized to the size of the parent element. On window resize the size will be automatically adjusted, but if you resize the parent element manually, you have to call te resize function of the viewer.
+### Browser-ready bundle
+
+A browser-ready bundle is available in every release. Just download and extract the zip file attached to the [latest release](https://github.com/kovacsv/Online3DViewer/releases) (o3dv_&lt;version&gt;.zip), and include the `o3dv.min.js` file on your site.
+
+```html
+<script type="text/javascript" src="o3dv.min.js"></script>
+```
+
+### NPM package
+
+The engine is also available as an NPM package called [online-3d-viewer](https://www.npmjs.com/package/online-3d-viewer). You can install it by the following command:
+```
+npm install online-3d-viewer
+```
+
+## How to embed the engine?
+
+The embedding code needs a parent element (preferably a div). The viewer canvas will be automatically resized to the size of the parent element. On window resize the size will be automatically adjusted, but if you resize the parent element manually, you have to call the resize function of the viewer.
 
 There are two ways to embed the engine:
 - Use the provided helper functions, and define everything as attributes of the parent element. This is the easiest way to embed the engine.
 - Do the initialization by code. This needs some scripting, but you will have more freedom.
 
-## Embed with helper function
+### Embed with helper function
 
-1. Download and extract the zip file for the [latest release](https://github.com/kovacsv/Online3DViewer/releases) (o3dv_&lt;version&gt;.zip).
-2. Include the `o3dv.min.js` file on your site.
-```html
-<script type="text/javascript" src="o3dv.min.js"></script>
-```
-3. Call the initialization code anywhere on the site.
-```html
-<script type='text/javascript'>
-    OV.SetExternalLibLocation ('libs'); // tell the engine where to find the libs folder
-    OV.Init3DViewerElements (); // init all viewers on the page
-</script>
+Call the initialization code anywhere on the site.
+```js
+OV.SetExternalLibLocation ('libs'); // tell the engine where to find the libs folder
+OV.Init3DViewerElements (); // init all viewers on the page
 ```
 
 And that's it. If you create elements with the class name `online_3d_viewer`, the models will be automatically loaded. For example:
@@ -31,38 +41,6 @@ And that's it. If you create elements with the class name `online_3d_viewer`, th
 </div>
 ```
 
-Full code:
-```html
-<!DOCTYPE html>
-<html>
-
-<head>
-    <meta http-equiv="content-type" content="text/html;charset=utf-8">
-    <meta name="viewport" content="width=device-width, user-scalable=no">
-
-    <title>Online 3D Viewer</title>
-
-    <script type="text/javascript" src="o3dv.min.js"></script>
-    <script type='text/javascript'>
-        OV.SetExternalLibLocation ('libs');
-        OV.Init3DViewerElements ();
-    </script>
-</head>
-
-<body>
-    <div class="online_3d_viewer"
-        style="width: 800px; height: 600px;"
-        model="testfiles/obj/hundred_cubes.obj,testfiles/obj/hundred_cubes.mtl"
-        camera="3,1,2,0,0,0,0,0,1"
-        defaultcolor="200,0,0"
-        backgroundcolor="200,200,200"
-        edgesettings="on,0,0,0,1">
-    </div>
-</body>
-
-</html>
-```
-
 You can specify model parameters:
 - **model:** Relative path to model files separated with commas.
 - **camera:** Camera parameters (eye, center, up) separated with commas.
@@ -71,16 +49,9 @@ You can specify model parameters:
 - **edgesettings:** Edge display settings ('on'/'off', r, g, b, threshold angle). _(From version 0.8.2.)_
 - **environmentmap:** Comma separated list of six images forming a texture box. _(From version 0.7.17.)_
 
-## Embed with coding
+### Embed with coding
 
-_This is available from version 0.8.3 only._
-
-1. Download and extract the zip file for the [latest release](https://github.com/kovacsv/Online3DViewer/releases) (o3dv_&lt;version&gt;.zip).
-2. Include the `o3dv.min.js` file on your site.
-```html
-<script type="text/javascript" src="o3dv.min.js"></script>
-```
-3. Create an `OV.EmbeddedViewer` instance anywhere it's needed. 
+Create an `OV.EmbeddedViewer` instance anywhere it's needed. 
 
 Example:
 ```js
