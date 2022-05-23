@@ -13,7 +13,7 @@ A browser-ready bundle is available in every release. Just download and extract 
 
 The engine is also available as an NPM package called [online-3d-viewer](https://www.npmjs.com/package/online-3d-viewer). This is an ES6 module that can be used with the `import` command. A full example is available here: [Online3DViewerExample](https://github.com/kovacsv/Online3DViewerExample).
 
-You can install it by the following command:
+You can install the package by the following command:
 ```
 npm install online-3d-viewer
 ```
