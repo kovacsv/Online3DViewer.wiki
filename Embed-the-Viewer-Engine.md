@@ -4,18 +4,24 @@ It's possible to embed the Online 3D Viewer Engine in your website to visualize 
 
 ### Browser-ready bundle
 
-A browser-ready bundle is available in every release. Just download and extract the zip file attached to the [latest release](https://github.com/kovacsv/Online3DViewer/releases) (o3dv_&lt;version&gt;.zip), and include the `o3dv.min.js` file on your site.
-
+A browser-ready bundle is available in every release. Just download and extract the zip file attached to the [latest release](https://github.com/kovacsv/Online3DViewer/releases), and include the `o3dv.min.js` file on your site.
 ```html
 <script type="text/javascript" src="o3dv.min.js"></script>
 ```
 
 ### NPM package
 
-The engine is also available as an NPM package called [online-3d-viewer](https://www.npmjs.com/package/online-3d-viewer). You can install it by the following command:
+The engine is also available as an NPM package called [online-3d-viewer](https://www.npmjs.com/package/online-3d-viewer). This is an ES6 module that can be used with the `import` command. You can install it by the following command:
 ```
 npm install online-3d-viewer
 ```
+
+After this you must import it where you need it.
+```js
+import * as OV from 'online-3d-viewer';
+```
+
+[Online3DViewerExample](https://github.com/kovacsv/Online3DViewerExample) is a complete example of using the engine as an NPM package.
 
 ## How to embed the engine?
 
