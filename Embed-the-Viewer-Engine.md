@@ -1,4 +1,4 @@
-It's possible to embed the Online 3D Viewer Engine in your website to visualize 3D models. Working examples are available here: [Online3DViewerExample](https://github.com/kovacsv/Online3DViewerExample).
+This document guides you through the process of using the Online 3D Viewer engine in your website. You can check some working examples here: [Online3DViewerExample](https://github.com/kovacsv/Online3DViewerExample).
 
 ## How to get the engine?
 
