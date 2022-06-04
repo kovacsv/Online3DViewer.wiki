@@ -1,4 +1,4 @@
-It's possible to embed the Online 3D Viewer Engine in your website to visualize 3D models.
+It's possible to embed the Online 3D Viewer Engine in your website to visualize 3D models. Working examples are available here: [Online3DViewerExample](https://github.com/kovacsv/Online3DViewerExample).
 
 ## How to get the engine?
 
@@ -11,7 +11,7 @@ A browser-ready bundle is available in every release. Just download and extract 
 
 ### NPM package
 
-The engine is also available as an NPM package called [online-3d-viewer](https://www.npmjs.com/package/online-3d-viewer). This is an ES6 module that can be used with the `import` command. A full example is available here: [Online3DViewerExample](https://github.com/kovacsv/Online3DViewerExample).
+The engine is also available as an NPM package called [online-3d-viewer](https://www.npmjs.com/package/online-3d-viewer). This is an ES6 module that can be used with the `import` command.
 
 You can install the package by the following command:
 ```
