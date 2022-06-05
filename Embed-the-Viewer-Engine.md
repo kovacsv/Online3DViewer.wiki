@@ -97,7 +97,7 @@ window.addEventListener ('load', () => {
     });
 
     // load a model providing model urls
-    viewer.LoadModelFromUrls ([
+    viewer.LoadModelFromUrlList ([
         '../../test/testfiles/obj/hundred_cubes.obj',
         '../../test/testfiles/obj/hundred_cubes.mtl'
     ]);
@@ -107,7 +107,7 @@ window.addEventListener ('load', () => {
 After the initailization you can access the `OV.Viewer` instance by calling the `GetViewer` function of the `OV.EmbeddedViewer` instance. With the viewer instance you can access all the functionalities of the viewer.
 
 Since currently no detailed documentation is available, you may check the code of the `OV.Viewer` class for the available functions:
-https://github.com/kovacsv/Online3DViewer/blob/master/source/viewer/viewer.js
+https://github.com/kovacsv/Online3DViewer/blob/master/source/engine/viewer/viewer.js
 
 ## Using the provided external libraries
 
