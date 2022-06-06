@@ -82,14 +82,17 @@ window.addEventListener ('load', () => {
             edgeColor : new OV.Color (0, 0, 0),
             edgeThreshold : 1
         },
-        environmentMap : [
-            '../website/assets/envmaps/grayclouds/posx.jpg',
-            '../website/assets/envmaps/grayclouds/negx.jpg',
-            '../website/assets/envmaps/grayclouds/posy.jpg',
-            '../website/assets/envmaps/grayclouds/negy.jpg',
-            '../website/assets/envmaps/grayclouds/posz.jpg',
-            '../website/assets/envmaps/grayclouds/negz.jpg'
-        ],
+        environmentSettings : {
+            environmentMap : [
+                'envmaps/fishermans_bastion/posx.jpg',
+                'envmaps/fishermans_bastion/negx.jpg',
+                'envmaps/fishermans_bastion/posy.jpg',
+                'envmaps/fishermans_bastion/negy.jpg',
+                'envmaps/fishermans_bastion/posz.jpg',
+                'envmaps/fishermans_bastion/negz.jpg'
+            ],
+            backgroundIsEnvMap : false
+        },
         onModelLoaded : () => {
             let model = viewer.GetModel ();
             // do something with the model
