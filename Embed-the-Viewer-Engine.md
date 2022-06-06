@@ -97,7 +97,7 @@ window.addEventListener ('load', () => {
     });
 
     // load a model providing model urls
-    viewer.LoadModelFromUrlList ([
+    viewer.LoadModelFromUrls ([
         '../../test/testfiles/obj/hundred_cubes.obj',
         '../../test/testfiles/obj/hundred_cubes.mtl'
     ]);
