@@ -89,7 +89,7 @@ window.addEventListener ('load', () => {
             '../website/assets/envmaps/grayclouds/negy.jpg',
             '../website/assets/envmaps/grayclouds/posz.jpg',
             '../website/assets/envmaps/grayclouds/negz.jpg'
-        ]
+        ],
         onModelLoaded : () => {
             let model = viewer.GetModel ();
             // do something with the model
