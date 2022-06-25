@@ -50,11 +50,11 @@ And that's it. If you create elements with the class name `online_3d_viewer`, th
 You can specify model parameters:
 - **model:** Relative path to model files separated with commas.
 - **camera:** Camera parameters (eye, center, up) separated with commas.
-- **defaultcolor:** Default color (r, g, b) for surfaces with no material. _(Before version 0.7.16 it was called color.)_
-- **backgroundcolor:** Canvas background color (r, g, b). _(Before version 0.7.16 it was called background.)_
-- **edgesettings:** Edge display settings ('on'/'off', r, g, b, threshold angle). _(From version 0.8.2.)_
-- **environmentmap:** Comma separated list of six images forming a texture box. _(From version 0.7.17.)_
-
+- **defaultcolor:** Default color (r, g, b) for surfaces with no material.
+- **backgroundcolor:** Canvas background color (r, g, b).
+- **edgesettings:** Edge display settings ('on'/'off', r, g, b, threshold angle).
+- **environmentmap:** Comma separated list of six images forming a texture box.
+- **environmentmapbg:** Boolean ("true" or "false") to set the environment map as background.
 ### Embed with coding
 
 Create an `OV.EmbeddedViewer` instance anywhere it's needed. 
