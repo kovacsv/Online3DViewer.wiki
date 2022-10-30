@@ -75,11 +75,11 @@ window.addEventListener ('load', () => {
             new OV.Coord3D (0.0, 0.0, 0.0),
             new OV.Coord3D (0.0, 0.0, 1.0)
         ),
-        backgroundColor : new OV.Color (255, 255, 255),
-        defaultColor : new OV.Color (200, 200, 200),
+        backgroundColor : new OV.RGBAColor (255, 255, 255, 255),
+        defaultColor : new OV.RGBColor (200, 200, 200),
         edgeSettings : {
             showEdges : false,
-            edgeColor : new OV.Color (0, 0, 0),
+            edgeColor : new OV.RGBColor (0, 0, 0),
             edgeThreshold : 1
         },
         environmentSettings : {
