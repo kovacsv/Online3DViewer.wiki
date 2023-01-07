@@ -8,7 +8,7 @@ Online 3D Viewer builds up from two parts:
 ## Get Started
 - [[Architectural Documentation]]
 - [[Set Up the Development Environment]]
-- [[Embed the Viewer Engine]]
+- [Engine Reference Documentation](https://kovacsv.github.io/Online3DViewer)
 
 ## Contribution
 
