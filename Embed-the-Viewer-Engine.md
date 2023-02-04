@@ -1,1 +1,0 @@
-This page is moved to the [engine documentation](https://kovacsv.github.io/Online3DViewer).
